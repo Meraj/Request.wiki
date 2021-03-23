@@ -1,3 +1,16 @@
 # list of all methods: 
-* setUserAgent
-* setMethod
+* setUserAgent("string")
+* setMethod("get") // setMethod("post")
+* setUrl("http://google.com")
+* setTimeOut(5000) //milliseconds
+* verifyHost(true or false) // for sites with ssl
+* followRedirects(true or false)
+* maxRedirects(5) // int max redirects to follow
+* addParameter("name","value") // add parameter post request
+* execute() // execute request
+* reset() // reset curl
+---
+### static functions
+* Request::get("http://google.com") // get url
+* Request::get("http://google.com",true) // get url and verify host
+* Request::get("http://google.com",false,4) // get url and do NOT verify host, with max redirect 4
