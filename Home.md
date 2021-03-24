@@ -6,7 +6,10 @@
 * verifyHost(true or false) // for sites with ssl
 * followRedirects(true or false)
 * maxRedirects(5) // int max redirects to follow
-* addParameter("name","value") // add parameter post request
+* doDebug(true or false) // set CURLOPT_VERBOSE to true or false
+* addParameter("name","value") // add parameter in request
+* addHeader("name","value") // add header -> name: value
+* addHeader("name") // add header -> name;
 * execute() // execute request
 * reset() // reset curl
 ---
