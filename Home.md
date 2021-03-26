@@ -10,10 +10,18 @@
 * addParameter("name","value") // add parameter in request
 * addHeader("name","value") // add header -> name: value
 * addHeader("name") // add header -> name;
-* execute() // execute request
+* execute() // execute request // return Response
 * reset() // reset curl
 ---
 ### static functions
 * Request::get("http://google.com") // get url // return Response
 * Request::get("http://google.com",true) // get url and verify host // return Response
 * Request::get("http://google.com",false,4) // get url and do NOT verify host, with max redirect 4 // return Response
+
+
+## Response
+Response class has 3 variables
+* URL
+* body
+* response_code
+when return response all of these 3 variables filled
