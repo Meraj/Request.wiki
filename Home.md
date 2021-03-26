@@ -24,4 +24,5 @@ Response class has 3 variables
 * URL
 * body
 * response_code
+
 when return response all of these 3 variables filled
