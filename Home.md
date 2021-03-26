@@ -14,6 +14,6 @@
 * reset() // reset curl
 ---
 ### static functions
-* Request::get("http://google.com") // get url
-* Request::get("http://google.com",true) // get url and verify host
-* Request::get("http://google.com",false,4) // get url and do NOT verify host, with max redirect 4
+* Request::get("http://google.com") // get url // return Response
+* Request::get("http://google.com",true) // get url and verify host // return Response
+* Request::get("http://google.com",false,4) // get url and do NOT verify host, with max redirect 4 // return Response
